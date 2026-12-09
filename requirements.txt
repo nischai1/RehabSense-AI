@@ -1,0 +1,6 @@
+streamlit>=1.40
+numpy>=1.26
+pandas>=2.0
+plotly>=5.18
+pyserial>=3.5
+paho-mqtt>=2.0
